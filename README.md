@@ -127,3 +127,21 @@ Mechinagar Municipality Office
 📍 Address: Mechinagar-5, Jhapa, Nepal
 
 Built with ❤️ for the people of Mechinagar Municipality | © 2026
+## 📦 Download & Extract
+
+### Backend API
+1. Download `MechinagarLabourAPI.zip`
+2. Extract to your local machine
+3. Open in Visual Studio 2022
+4. Run `dotnet restore`
+5. Run `dotnet run`
+
+### Frontend React  
+1. Download `mechinagar-frontend.zip`
+2. Extract to your local machine
+3. Run `npm install`
+4. Run `npm start`
+
+### Database
+1. Download `Database-Scripts.zip`
+2. Extract and run `MechinagarLabourDB.sql` in SSMS
